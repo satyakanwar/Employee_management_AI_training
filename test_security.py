@@ -1,9 +1,2 @@
-import subprocess
-
-PASSWORD = "SuperSecret123!"
-
-def run(cmd):
-    return subprocess.run(cmd, shell=True)
-
-#endingg
-#testing
+import os
+PASSWORD = os.environ.get("APP_PASSWORD", "")
